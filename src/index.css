@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,450;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-sage: #5A5A40;
+  --color-sage-light: #8A8A70;
+  --color-terracotta: #D47B5A;
+  --color-cream: #FFFFFF;
+  --color-ink: #2D2D2A;
+  --color-bg-natural: #F5F5F0;
+}
+
+/* Custom styles for image zoom and custom overlays */
+.canvas-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.annotation-box {
+  transition: all 0.2s ease-in-out;
+}
+
+.annotation-box:hover {
+  background-color: rgba(212, 123, 90, 0.2);
+  border-width: 3px;
+}
+

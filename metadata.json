@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Identifikasi Kesehatan Tanaman",
+  "description": "Sistem Identifikasi Kesehatan Tanaman (Sehat/Sakit) Berbasis Pengolahan Citra Digital menggunakan Gemini AI untuk diagnosis dan visualisasi daun tanaman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
